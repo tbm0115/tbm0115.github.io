@@ -1,10 +1,10 @@
 {
-  "lastUpdatedAt": "2026-11-30T08:19:13.210Z",
+  "lastUpdatedAt": "2026-12-01T02:00:00.191Z",
   "summary": {
     "checked": 9,
     "reachable": 5,
-    "unreachable": 2,
-    "unknown": 2,
+    "unreachable": 1,
+    "unknown": 3,
     "feedsChecked": 4,
     "feedErrors": 0
   },
@@ -19,15 +19,15 @@
       "feedUrl": "https://github.com/tbm0115.atom",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://github.com/tbm0115",
-        "responseTimeMs": 226,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 433,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "ok",
       "latestItems": [
@@ -65,15 +65,15 @@
       "url": "https://codepen.io/tbm0115",
       "isReachable": false,
       "reachabilityStatus": "unknown",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": false,
         "reachabilityStatus": "unknown",
         "statusCode": 403,
         "statusText": "Forbidden",
         "finalUrl": "https://codepen.io/tbm0115",
-        "responseTimeMs": 26,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 76,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "not-configured",
       "latestItems": []
@@ -88,15 +88,15 @@
       "stackExchangeUserId": 4585104,
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://stackoverflow.com/users/story/4585104",
-        "responseTimeMs": 90,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 220,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "ok",
       "latestItems": [
@@ -138,15 +138,15 @@
       "stackExchangeUserId": 98,
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://3dprinting.stackexchange.com/users/98/tbm0115",
-        "responseTimeMs": 160,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 248,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "ok",
       "latestItems": [
@@ -188,15 +188,15 @@
       "stackExchangeUserId": 16,
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://iot.stackexchange.com/users/16/tbm0115",
-        "responseTimeMs": 109,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 296,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "ok",
       "latestItems": [
@@ -234,16 +234,16 @@
       "type": "Member",
       "url": "https://www.linkedin.com/in/trais-mcallister-19648b5b/",
       "isReachable": false,
-      "reachabilityStatus": "unreachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "reachabilityStatus": "unknown",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": false,
-        "reachabilityStatus": "unreachable",
-        "statusCode": 999,
-        "statusText": "<none>",
-        "finalUrl": "https://www.linkedin.com/in/trais-mcallister-19648b5b",
-        "responseTimeMs": 272,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "reachabilityStatus": "unknown",
+        "statusCode": 429,
+        "statusText": "Too Many Requests",
+        "finalUrl": "https://www.linkedin.com/in/trais-mcallister-19648b5b/",
+        "responseTimeMs": 243,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "not-configured",
       "latestItems": []
@@ -255,15 +255,15 @@
       "url": "https://www.thingiverse.com/tbm0115/about",
       "isReachable": false,
       "reachabilityStatus": "unreachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": false,
         "reachabilityStatus": "unreachable",
         "statusCode": 404,
         "statusText": "Not Found",
         "finalUrl": "https://www.thingiverse.com/tbm0115/about",
-        "responseTimeMs": 56,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 357,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "not-configured",
       "latestItems": []
@@ -275,15 +275,15 @@
       "url": "https://www.makexyz.com/store/maker/tbm0115",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://www.makexyz.com/store/maker/tbm0115",
-        "responseTimeMs": 98,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 496,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "not-configured",
       "latestItems": []
@@ -295,15 +295,15 @@
       "url": "https://grabcad.com/trais.mcallister-1/",
       "isReachable": false,
       "reachabilityStatus": "unknown",
-      "lastCheckedAt": "2026-11-30T08:19:13.210Z",
+      "lastCheckedAt": "2026-12-01T02:00:00.191Z",
       "check": {
         "ok": false,
         "reachabilityStatus": "unknown",
         "statusCode": 403,
         "statusText": "Forbidden",
         "finalUrl": "https://grabcad.com/trais.mcallister-1/",
-        "responseTimeMs": 32,
-        "checkedAt": "2026-11-30T08:19:13.210Z"
+        "responseTimeMs": 226,
+        "checkedAt": "2026-12-01T02:00:00.191Z"
       },
       "feedStatus": "not-configured",
       "latestItems": []
