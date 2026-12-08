@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-07T08:06:51.529Z",
+  "lastUpdatedAt": "2026-12-08T01:58:36.455Z",
   "summary": {
     "checked": 15,
     "reachable": 13,
@@ -19,15 +19,15 @@
       "statusLabel": "In development",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://utilities.games/",
-        "responseTimeMs": 486,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 388,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -40,15 +40,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://consoul.dev/",
-        "responseTimeMs": 250,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 114,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -61,15 +61,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://lightworks.app/",
-        "responseTimeMs": 2870,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 411,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -82,15 +82,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://recipedia.lightworks.app/",
-        "responseTimeMs": 514,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 419,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -103,15 +103,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://homesystems.lightworks.app/",
-        "responseTimeMs": 493,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 425,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -124,15 +124,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://mtcup.org/",
-        "responseTimeMs": 1737,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 797,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -145,15 +145,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://traismcallister.me/",
-        "responseTimeMs": 1479,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 665,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -166,15 +166,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://traismcallister.me/",
-        "responseTimeMs": 840,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 471,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -187,15 +187,15 @@
       "statusLabel": "Inactive",
       "isReachable": false,
       "reachabilityStatus": "unreachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": false,
         "reachabilityStatus": "unreachable",
         "statusCode": 404,
         "statusText": "Not Found",
         "finalUrl": "http://www.offthewallcreations.xyz/",
-        "responseTimeMs": 2124,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 1207,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -208,15 +208,15 @@
       "statusLabel": "Inactive",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://www.otwc.xyz/",
-        "responseTimeMs": 1549,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 828,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -229,15 +229,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "http://switchpanel.traismcallister.me/",
-        "responseTimeMs": 1577,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 653,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -250,15 +250,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://traismcallister.me/Sticky-Notes-Grid/",
-        "responseTimeMs": 1415,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 632,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -271,15 +271,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://traismcallister.me/Catering-Label-Template/",
-        "responseTimeMs": 1448,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 622,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -292,15 +292,15 @@
       "statusLabel": "Active",
       "isReachable": true,
       "reachabilityStatus": "reachable",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": true,
         "reachabilityStatus": "reachable",
         "statusCode": 200,
         "statusText": "OK",
         "finalUrl": "https://batcher.offthewallcreations.xyz/",
-        "responseTimeMs": 1054,
-        "checkedAt": "2026-12-07T08:06:51.529Z"
+        "responseTimeMs": 624,
+        "checkedAt": "2026-12-08T01:58:36.455Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       "statusLabel": "Active",
       "isReachable": false,
       "reachabilityStatus": "unknown",
-      "lastCheckedAt": "2026-12-07T08:06:51.529Z",
+      "lastCheckedAt": "2026-12-08T01:58:36.455Z",
       "check": {
         "ok": false,
         "reachabilityStatus": "unknown",
         "statusCode": null,
         "statusText": "Request failed",
         "finalUrl": "https://lattice.offthewallcreations.xyz/",
-        "responseTimeMs": 1590,
-        "checkedAt": "2026-12-07T08:06:51.529Z",
+        "responseTimeMs": 750,
+        "checkedAt": "2026-12-08T01:58:36.455Z",
         "error": "fetch failed"
       }
     }
