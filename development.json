@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-30T06:22:51.101Z",
+  "lastUpdatedAt": "2026-12-30T19:30:17.644Z",
   "status": "ok",
   "githubUsername": "tbm0115",
   "summary": {
@@ -69,13 +69,13 @@
       "forks": 0,
       "openIssues": 0,
       "updatedAt": "2026-11-12T16:13:10Z",
-      "pushedAt": "2026-12-29T19:56:38Z",
+      "pushedAt": "2026-12-30T06:23:00Z",
       "latestActivity": {
         "type": "Repository",
         "repo": "tbm0115/tbm0115.github.io",
         "summary": "Repository updated from a recent push",
         "url": "https://github.com/tbm0115/tbm0115.github.io",
-        "createdAt": "2026-12-29T19:56:38Z"
+        "createdAt": "2026-12-30T06:23:00Z"
       }
     },
     {
@@ -125,13 +125,13 @@
       "forks": 2,
       "openIssues": 1,
       "updatedAt": "2026-08-31T01:40:29Z",
-      "pushedAt": "2026-05-23T14:09:35Z",
+      "pushedAt": "2026-12-30T16:52:10Z",
       "latestActivity": {
-        "type": "Repository",
+        "type": "Release",
         "repo": "tbm0115/YouTube-Music-Mini-Player",
-        "summary": "Repository updated from a recent push",
-        "url": "https://github.com/tbm0115/YouTube-Music-Mini-Player",
-        "createdAt": "2026-05-23T14:09:35Z"
+        "summary": "Published release v1.2.1 — Chladni Pulse and the Punch slider",
+        "url": "https://github.com/tbm0115/YouTube-Music-Mini-Player/releases/tag/v1.2.1",
+        "createdAt": "2026-12-30T16:53:32Z"
       }
     },
     {
@@ -151,13 +151,13 @@
       "forks": 0,
       "openIssues": 0,
       "updatedAt": "2026-08-12T14:40:50Z",
-      "pushedAt": "2026-10-12T15:21:34Z",
+      "pushedAt": "2026-12-30T15:52:05Z",
       "latestActivity": {
         "type": "Repository",
         "repo": "tbm0115/ThinkComposer",
         "summary": "Repository updated from a recent push",
         "url": "https://github.com/tbm0115/ThinkComposer",
-        "createdAt": "2026-10-12T15:21:34Z"
+        "createdAt": "2026-12-30T15:52:05Z"
       }
     },
     {
@@ -266,6 +266,20 @@
     }
   ],
   "latestPublicEvents": [
+    {
+      "type": "Release",
+      "repo": "tbm0115/YouTube-Music-Mini-Player",
+      "summary": "Published release v1.2.1 — Chladni Pulse and the Punch slider",
+      "url": "https://github.com/tbm0115/YouTube-Music-Mini-Player/releases/tag/v1.2.1",
+      "createdAt": "2026-12-30T16:53:32Z"
+    },
+    {
+      "type": "Release",
+      "repo": "tbm0115/YouTube-Music-Mini-Player",
+      "summary": "Published release v1.2.0 — Chladni Plate and Cymatics Dish",
+      "url": "https://github.com/tbm0115/YouTube-Music-Mini-Player/releases/tag/v1.2.0",
+      "createdAt": "2026-12-30T16:05:09Z"
+    },
     {
       "type": "Pull Request",
       "repo": "mtconnect/cppagent",
